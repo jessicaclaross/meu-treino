@@ -3,73 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#0D1110" />
+  <meta name="theme-color" content="#0E0E12" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Meu Treino" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230E0E12'/%3E%3Crect x='14' y='14' width='152' height='152' rx='30' fill='none' stroke='%23F6B8CA' stroke-width='4' stroke-opacity='0.35'/%3E%3Cpath d='M52 90h76M44 70v40M136 70v40M58 60v60M122 60v60M34 78v24M146 78v24' stroke='%23F6B8CA' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230E0E12'/%3E%3Crect x='14' y='14' width='152' height='152' rx='30' fill='none' stroke='%23F6B8CA' stroke-width='4' stroke-opacity='0.4'/%3E%3Cpath d='M52 90h76M44 70v40M136 70v40M58 60v60M122 60v60M34 78v24M146 78v24' stroke='%23F6B8CA' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E" />
   <title>Meu Plano • Hipertrofia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     /* ==========================================================================
-       DESIGN TOKENS: OBSIDIAN & SAGE (DARK) + WARM ALABASTER (LIGHT)
+       DESIGN TOKENS: OBSIDIAN & ROSA BEBÊ (DARK) + MODO CLARO ELEGANTE
        ========================================================================== */
     :root {
-      --bg: #0D1110;
-      --surface: #151B19;
-      --surface-2: #1C2421;
-      --surface-hover: #232E2A;
-      --border: #232E2A;
-      --border-strong: #2F3E39;
-      --text: #F3F4F6;
-      --text-muted: #9CA3AF;
-      --text-subtle: #6B7280;
+      --bg: #0E0E12;
+      --surface: #17171D;
+      --surface-2: #1F1F27;
+      --surface-hover: #272731;
+      --border: #272731;
+      --border-strong: #353543;
+      --text: #F7F5F7;
+      --text-muted: #A39EA8;
+      --text-subtle: #78737E;
 
-      --accent: #34D399;
-      --accent-light: #6EE7B7;
-      --accent-soft: rgba(52, 211, 153, 0.14);
-      --accent-border: rgba(110, 231, 183, 0.35);
+      --accent: #F6B8CA;
+      --accent-vivid: #F29BB5;
+      --accent-ink: #1F0F16;
+      --accent-soft: rgba(246, 184, 202, 0.14);
+      --accent-border: rgba(246, 184, 202, 0.36);
 
-      --amber: #FBBF24;
-      --amber-soft: rgba(251, 191, 36, 0.14);
-      --amber-border: rgba(251, 191, 36, 0.35);
+      --lilac: #D8B4FE;
+      --lilac-soft: rgba(216, 180, 254, 0.14);
+      --lilac-border: rgba(216, 180, 254, 0.34);
 
-      --coral: #FB7185;
-      --coral-soft: rgba(251, 113, 133, 0.14);
-      --coral-border: rgba(251, 113, 133, 0.35);
+      --rose-deep: #FB7185;
+      --rose-deep-soft: rgba(251, 113, 133, 0.14);
+      --rose-deep-border: rgba(251, 113, 133, 0.34);
 
-      --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
       --radius: 18px;
-      --radius-sm: 12px;
       --header-h: 64px;
       --nav-h: 72px;
     }
 
     [data-theme="light"] {
-      --bg: #F7F8F7;
+      --bg: #FCF9FA;
       --surface: #FFFFFF;
-      --surface-2: #F0F3F1;
-      --surface-hover: #E5EAE7;
-      --border: #E2E8E5;
-      --border-strong: #CBD5D0;
-      --text: #111815;
-      --text-muted: #4B5563;
-      --text-subtle: #6B7280;
+      --surface-2: #F7EFF2;
+      --surface-hover: #EFE2E7;
+      --border: #EDE1E5;
+      --border-strong: #DEC9D1;
+      --text: #1B161A;
+      --text-muted: #5F555D;
+      --text-subtle: #887C85;
 
-      --accent: #059669;
-      --accent-light: #10B981;
-      --accent-soft: rgba(5, 150, 105, 0.11);
-      --accent-border: rgba(5, 150, 105, 0.32);
+      --accent: #E48AA6;
+      --accent-vivid: #D67191;
+      --accent-ink: #FFFFFF;
+      --accent-soft: #F8DCE4;
+      --accent-border: rgba(228, 138, 166, 0.48);
 
-      --amber: #D97706;
-      --amber-soft: rgba(217, 119, 6, 0.12);
-      --amber-border: rgba(217, 119, 6, 0.32);
+      --lilac: #9364C7;
+      --lilac-soft: rgba(147, 100, 199, 0.12);
+      --lilac-border: rgba(147, 100, 199, 0.32);
 
-      --coral: #E11D48;
-      --coral-soft: rgba(225, 29, 72, 0.10);
-      --coral-border: rgba(225, 29, 72, 0.28);
+      --rose-deep: #D9486D;
+      --rose-deep-soft: rgba(217, 72, 109, 0.10);
+      --rose-deep-border: rgba(217, 72, 109, 0.28);
 
-      --shadow: 0 6px 20px rgba(15, 23, 20, 0.06);
+      --shadow: 0 6px 20px rgba(34, 18, 25, 0.06);
     }
 
     /* ==========================================================================
@@ -85,7 +89,7 @@
       padding: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
       font-size: 14.5px;
       line-height: 1.45;
       overflow-x: hidden;
@@ -94,7 +98,7 @@
     }
 
     h1, h2, h3, h4, .font-display {
-      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, system-ui, sans-serif;
       margin: 0;
       letter-spacing: -0.02em;
     }
@@ -120,7 +124,7 @@
       min-height: 100dvh;
       position: relative;
       padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
-      padding-bottom: calc(var(--nav-h) + 84px + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(var(--nav-h) + 104px + env(safe-area-inset-bottom, 0px));
     }
 
     /* ==========================================================================
@@ -156,7 +160,7 @@
       font-weight: 800;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .brand-dot {
@@ -164,6 +168,7 @@
       height: 8px;
       border-radius: 50%;
       background: var(--accent);
+      box-shadow: 0 0 10px var(--accent-border);
       display: inline-block;
     }
 
@@ -173,7 +178,7 @@
       gap: 5px;
       font-size: 11.5px;
       font-weight: 700;
-      color: var(--accent-light);
+      color: var(--accent);
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
       padding: 2px 9px;
@@ -182,7 +187,7 @@
     }
 
     [data-theme="light"] .goal-pill {
-      color: var(--accent);
+      color: var(--accent-vivid);
     }
 
     .icon-btn {
@@ -262,10 +267,10 @@
       white-space: nowrap;
     }
 
-    .badge-accent { background: var(--accent-soft); color: var(--accent-light); border: 1px solid var(--accent-border); }
-    [data-theme="light"] .badge-accent { color: var(--accent); }
-    .badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
-    .badge-coral { background: var(--coral-soft); color: var(--coral); border: 1px solid var(--coral-border); }
+    .badge-accent { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
+    [data-theme="light"] .badge-accent { color: var(--accent-vivid); }
+    .badge-lilac { background: var(--lilac-soft); color: var(--lilac); border: 1px solid var(--lilac-border); }
+    .badge-rose { background: var(--rose-deep-soft); color: var(--rose-deep); border: 1px solid var(--rose-deep-border); }
     .badge-neutral { background: var(--surface-2); color: var(--text-muted); border: 1px solid var(--border); }
 
     .progress-track {
@@ -278,13 +283,9 @@
 
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--accent), var(--accent-light));
+      background: linear-gradient(90deg, var(--accent-vivid), var(--accent));
       border-radius: 999px;
       transition: width 0.3s ease;
-    }
-
-    .progress-fill.amber {
-      background: linear-gradient(90deg, var(--amber), #FDE68A);
     }
 
     .btn {
@@ -297,18 +298,20 @@
       border-radius: 14px;
       font-weight: 700;
       font-size: 14px;
-      transition: transform 0.14s ease, opacity 0.14s ease;
+      transition: transform 0.14s ease, background 0.14s ease;
     }
 
     .btn:active { transform: scale(0.98); }
 
     .btn-primary {
       background: var(--accent);
-      color: #06281E;
+      color: var(--accent-ink);
       width: 100%;
     }
 
-    [data-theme="light"] .btn-primary { color: #FFFFFF; }
+    .btn-primary:hover {
+      background: var(--accent-vivid);
+    }
 
     .btn-secondary {
       background: var(--surface-2);
@@ -343,8 +346,67 @@
     .text-xs { font-size: 12px; }
 
     /* ==========================================================================
-       TAB 1: TREINOS
+       TAB 1: TREINOS & PAINEL DE DESCANSO EM DESTAQUE
        ========================================================================== */
+    .rest-panel {
+      background: linear-gradient(145deg, var(--surface), color-mix(in srgb, var(--surface) 88%, var(--accent)));
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .rest-panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .rest-panel-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    [data-theme="light"] .rest-panel-title { color: var(--accent-vivid); }
+
+    .rest-panel-clock {
+      font-family: 'Plus Jakarta Sans', monospace;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.02em;
+    }
+
+    .preset-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .preset-btn {
+      min-height: 36px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:active, .preset-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
     .day-pills {
       display: grid;
       grid-template-columns: repeat(6, 1fr);
@@ -371,10 +433,10 @@
     .day-pill.active {
       background: var(--accent-soft);
       border-color: var(--accent);
-      color: var(--accent-light);
+      color: var(--accent);
     }
 
-    [data-theme="light"] .day-pill.active { color: var(--accent); }
+    [data-theme="light"] .day-pill.active { color: var(--accent-vivid); }
 
     .day-pill .cardio-dot {
       width: 5px;
@@ -384,7 +446,7 @@
       background: transparent;
     }
 
-    .day-pill.has-cardio .cardio-dot { background: var(--amber); }
+    .day-pill.has-cardio .cardio-dot { background: var(--lilac); }
 
     .day-pill.is-today::after {
       content: '';
@@ -394,7 +456,7 @@
       width: 5px;
       height: 5px;
       border-radius: 50%;
-      background: var(--coral);
+      background: var(--accent-vivid);
     }
 
     .workout-hero {
@@ -403,7 +465,7 @@
     }
 
     .workout-hero h2 {
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 800;
     }
 
@@ -438,7 +500,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin-top: 5px;
+      margin-top: 6px;
     }
 
     .tip-btn {
@@ -542,11 +604,9 @@
     .set-circle.done {
       background: var(--accent);
       border-color: var(--accent);
-      color: #06281E;
+      color: var(--accent-ink);
       transform: scale(1.05);
     }
-
-    [data-theme="light"] .set-circle.done { color: #FFFFFF; }
 
     .ex-subfooter {
       display: flex;
@@ -557,8 +617,8 @@
     }
 
     .cardio-box {
-      border: 1px solid var(--amber-border);
-      background: linear-gradient(145deg, var(--surface), var(--amber-soft));
+      border: 1px solid var(--lilac-border);
+      background: linear-gradient(145deg, var(--surface), var(--lilac-soft));
     }
 
     .check-row {
@@ -586,15 +646,13 @@
     .checkbox-ui.checked {
       background: var(--accent);
       border-color: var(--accent);
-      color: #06281E;
+      color: var(--accent-ink);
     }
 
-    [data-theme="light"] .checkbox-ui.checked { color: #FFFFFF; }
-
-    .checkbox-ui.amber.checked {
-      background: var(--amber);
-      border-color: var(--amber);
-      color: #1F1500;
+    .checkbox-ui.lilac.checked {
+      background: var(--lilac);
+      border-color: var(--lilac);
+      color: #1F0F2A;
     }
 
     .collapsible-box summary {
@@ -620,7 +678,7 @@
     .guide-list strong { color: var(--text); }
 
     /* ==========================================================================
-       FLOATING REST TIMER BAR
+       FLOATING REST TIMER BAR (ACIMA DO MENU INFERIOR)
        ========================================================================== */
     .rest-bar {
       position: fixed;
@@ -629,40 +687,63 @@
       bottom: calc(var(--nav-h) + 10px + env(safe-area-inset-bottom, 0px));
       width: calc(100% - 24px);
       max-width: 456px;
-      background: color-mix(in srgb, var(--surface) 95%, transparent);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--accent-border);
+      background: color-mix(in srgb, var(--surface) 96%, transparent);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1.5px solid var(--accent-border);
       border-radius: 16px;
-      padding: 8px 12px;
+      padding: 10px 12px 9px;
       display: none;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-      z-index: 45;
+      flex-direction: column;
+      gap: 7px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+      z-index: 48;
     }
 
     .rest-bar.visible { display: flex; }
 
-    .rest-time {
-      font-family: 'Plus Jakarta Sans', monospace;
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--accent-light);
-      min-width: 58px;
+    .rest-bar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
     }
 
-    [data-theme="light"] .rest-time { color: var(--accent); }
+    .rest-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .rest-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 150px;
+    }
+
+    .rest-time {
+      font-family: 'Plus Jakarta Sans', monospace;
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    [data-theme="light"] .rest-time { color: var(--accent-vivid); }
 
     .rest-btns {
       display: flex;
       align-items: center;
       gap: 5px;
+      flex-shrink: 0;
     }
 
     .rest-pill-btn {
-      height: 32px;
+      height: 33px;
       padding: 0 9px;
       border-radius: 9px;
       background: var(--surface-2);
@@ -675,11 +756,135 @@
     .rest-pill-btn.primary {
       background: var(--accent);
       border-color: var(--accent);
-      color: #06281E;
+      color: var(--accent-ink);
+    }
+
+    .rest-progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .rest-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-vivid), var(--accent));
+      transition: width 0.35s linear;
     }
 
     /* ==========================================================================
-       TAB 2: REFEIÇÕES (INTERACTIVE NUTRITIONIST PLAN)
+       TAB 2: CALENDÁRIO
+       ========================================================================== */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 10px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .stat-lbl {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .cal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .cal-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      text-transform: capitalize;
+    }
+
+    .cal-weekdays, .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+
+    .cal-weekdays span {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-subtle);
+      padding-bottom: 4px;
+    }
+
+    .cal-day {
+      aspect-ratio: 1 / 1;
+      border-radius: 11px;
+      background: var(--surface-2);
+      border: 1px solid transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 600;
+      position: relative;
+    }
+
+    .cal-day.empty { background: transparent; pointer-events: none; }
+    .cal-day.today { border-color: var(--accent-vivid); }
+    .cal-day.selected { box-shadow: 0 0 0 2px var(--text); }
+    .cal-day.st-treino { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 800; }
+    [data-theme="light"] .cal-day.st-treino { color: var(--accent-vivid); }
+    .cal-day.st-cardio { background: var(--lilac-soft); border-color: var(--lilac); color: var(--lilac); font-weight: 800; }
+    .cal-day.st-descanso { background: var(--surface-hover); color: var(--text-muted); }
+
+    .cal-day .pip {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent-vivid);
+      position: absolute;
+      bottom: 4px;
+    }
+
+    .status-btns {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin: 10px 0;
+    }
+
+    .st-btn {
+      min-height: 38px;
+      border-radius: 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .st-btn.active-treino { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+    [data-theme="light"] .st-btn.active-treino { color: var(--accent-vivid); }
+    .st-btn.active-cardio { background: var(--lilac-soft); border-color: var(--lilac); color: var(--lilac); }
+    .st-btn.active-descanso { background: var(--surface-hover); border-color: var(--border-strong); color: var(--text); }
+
+    /* ==========================================================================
+       TAB 3: REFEIÇÕES
        ========================================================================== */
     .segmented {
       display: grid;
@@ -703,11 +908,11 @@
 
     .seg-btn.active {
       background: var(--accent-soft);
-      color: var(--accent-light);
+      color: var(--accent);
       border: 1px solid var(--accent-border);
     }
 
-    [data-theme="light"] .seg-btn.active { color: var(--accent); }
+    [data-theme="light"] .seg-btn.active { color: var(--accent-vivid); }
 
     .quick-trackers {
       display: grid;
@@ -749,10 +954,10 @@
     .mini-btn.accent {
       background: var(--accent-soft);
       border-color: var(--accent-border);
-      color: var(--accent-light);
+      color: var(--accent);
     }
 
-    [data-theme="light"] .mini-btn.accent { color: var(--accent); }
+    [data-theme="light"] .mini-btn.accent { color: var(--accent-vivid); }
 
     .creatine-pill {
       width: 100%;
@@ -771,10 +976,10 @@
     .creatine-pill.done {
       background: var(--accent-soft);
       border-color: var(--accent-border);
-      color: var(--accent-light);
+      color: var(--accent);
     }
 
-    [data-theme="light"] .creatine-pill.done { color: var(--accent); }
+    [data-theme="light"] .creatine-pill.done { color: var(--accent-vivid); }
 
     .meal-card {
       background: var(--surface);
@@ -888,17 +1093,19 @@
       padding: 9px 11px;
       border-radius: 11px;
       background: var(--surface-2);
-      border-left: 3px solid var(--amber);
+      border-left: 3px solid var(--accent);
       font-size: 12px;
       color: var(--text-muted);
     }
 
     .meal-note-details summary {
       font-weight: 700;
-      color: var(--amber);
+      color: var(--accent);
       cursor: pointer;
       list-style: none;
     }
+
+    [data-theme="light"] .meal-note-details summary { color: var(--accent-vivid); }
 
     .summary-list {
       margin: 10px 0 0;
@@ -913,115 +1120,6 @@
     }
 
     .summary-list li:last-child { border-bottom: none; }
-
-    /* ==========================================================================
-       TAB 3: CALENDÁRIO
-       ========================================================================== */
-    .stats-strip {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 11px 10px;
-      text-align: center;
-    }
-
-    .stat-val {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 18px;
-      font-weight: 800;
-    }
-
-    .stat-lbl {
-      font-size: 11px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .cal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-
-    .cal-title {
-      font-size: 15.5px;
-      font-weight: 800;
-      text-transform: capitalize;
-    }
-
-    .cal-weekdays, .cal-grid {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 6px;
-      text-align: center;
-    }
-
-    .cal-weekdays span {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-subtle);
-      padding-bottom: 4px;
-    }
-
-    .cal-day {
-      aspect-ratio: 1 / 1;
-      border-radius: 11px;
-      background: var(--surface-2);
-      border: 1px solid transparent;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      font-weight: 600;
-      position: relative;
-    }
-
-    .cal-day.empty { background: transparent; pointer-events: none; }
-    .cal-day.today { border-color: var(--coral); }
-    .cal-day.selected { box-shadow: 0 0 0 2px var(--text); }
-    .cal-day.st-treino { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-light); font-weight: 800; }
-    [data-theme="light"] .cal-day.st-treino { color: var(--accent); }
-    .cal-day.st-cardio { background: var(--amber-soft); border-color: var(--amber); color: var(--amber); font-weight: 800; }
-    .cal-day.st-descanso { background: var(--surface-hover); color: var(--text-muted); }
-
-    .cal-day .pip {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--coral);
-      position: absolute;
-      bottom: 4px;
-    }
-
-    .status-btns {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin: 10px 0;
-    }
-
-    .st-btn {
-      min-height: 38px;
-      border-radius: 10px;
-      font-size: 11.5px;
-      font-weight: 700;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-    }
-
-    .st-btn.active-treino { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-light); }
-    .st-btn.active-cardio { background: var(--amber-soft); border-color: var(--amber); color: var(--amber); }
-    .st-btn.active-descanso { background: var(--surface-hover); border-color: var(--border-strong); color: var(--text); }
 
     /* ==========================================================================
        TAB 4: PROGRESSO
@@ -1139,8 +1237,8 @@
       font-weight: 700;
     }
 
-    .nav-btn.active { color: var(--accent-light); }
-    [data-theme="light"] .nav-btn.active { color: var(--accent); }
+    .nav-btn.active { color: var(--accent); }
+    [data-theme="light"] .nav-btn.active { color: var(--accent-vivid); }
     .nav-btn svg { width: 21px; height: 21px; }
 
     /* ==========================================================================
@@ -1158,7 +1256,7 @@
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 600;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
       opacity: 0;
       pointer-events: none;
       transition: all 0.22s ease;
@@ -1189,69 +1287,42 @@
     <main class="main-content">
       <!-- ==================== TAB 1: TREINOS ==================== -->
       <section class="tab-panel active" id="tab-treinos">
+        <!-- PAINEL DE TIMER DE DESCANSO NO TOPO -->
+        <div class="rest-panel">
+          <div class="rest-panel-top">
+            <div class="rest-panel-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg>
+              <span>Timer de Descanso</span>
+            </div>
+            <div class="rest-panel-clock" id="topRestClock">Pronto</div>
+          </div>
+          <div class="preset-row">
+            <button class="preset-btn" data-preset="60">60s</button>
+            <button class="preset-btn" data-preset="90">90s</button>
+            <button class="preset-btn" data-preset="120">2m</button>
+            <button class="preset-btn" data-preset="180">3m</button>
+          </div>
+        </div>
+
         <div class="day-pills" id="dayPills"></div>
         <div id="workoutHero"></div>
         <div id="workoutList"></div>
 
         <details class="card collapsible-box" style="margin-top:12px;">
           <summary>
-            <span>Diretrizes Rápidas de Execução</span>
+            <span>Diretrizes do Plano</span>
             <span class="badge badge-neutral">Ver</span>
           </summary>
           <ul class="guide-list">
             <li><strong>Aquecimento:</strong> 5 min geral + 1–2 séries preparatórias progressivas no 1º exercício (não contam como trabalho).</li>
-            <li><strong>Intensidade:</strong> 1–3 repetições na reserva (RIR) nos compostos e 0–2 RIR nos isoladores.</li>
-            <li><strong>Progressão de carga:</strong> ao atingir o teto da faixa em todas as séries com técnica limpa, aumente a carga na sessão seguinte.</li>
+            <li><strong>Intensidade (RIR):</strong> 1–3 repetições na reserva nos compostos e 0–2 repetições na reserva nos isoladores.</li>
+            <li><strong>Progressão de carga:</strong> ao completar o teto da faixa em todas as séries com técnica limpa, aumente a carga na sessão seguinte.</li>
+            <li><strong>Reavaliação:</strong> revise cargas, medidas e recuperação após 6 a 8 semanas.</li>
           </ul>
         </details>
       </section>
 
-      <!-- ==================== TAB 2: REFEIÇÕES ==================== -->
-      <section class="tab-panel" id="tab-refeicoes">
-        <div class="segmented">
-          <button class="seg-btn" data-profile="presencial">Presencial (Seg–Ter)</button>
-          <button class="seg-btn" data-profile="homeoffice">Home Office (Qua–Dom)</button>
-        </div>
-
-        <div class="quick-trackers">
-          <div class="tracker-card">
-            <div class="water-row">
-              <span style="font-size:12px; font-weight:700;">Água</span>
-              <span style="font-size:12px; font-weight:800; color:var(--accent-light);"><span id="waterVal">0</span> / 2500 ml</span>
-            </div>
-            <div class="progress-track"><div class="progress-fill" id="waterBar" style="width:0%"></div></div>
-            <div class="water-btns">
-              <button class="mini-btn" id="waterMinus">-250ml</button>
-              <button class="mini-btn accent" id="waterPlus">+250ml</button>
-            </div>
-          </div>
-
-          <div class="tracker-card" style="display:flex; flex-direction:column; justify-content:space-between;">
-            <button class="creatine-pill" id="creatineBtn">
-              <span>Creatina (3g)</span>
-              <span id="creatineMark">○</span>
-            </button>
-            <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px;">
-              <span class="text-muted">Refeições</span>
-              <strong id="mealsDoneCount" style="color:var(--accent-light);">0/5</strong>
-            </div>
-          </div>
-        </div>
-
-        <div id="mealsContainer"></div>
-
-        <details class="card collapsible-box" id="mealSummaryBox">
-          <summary>
-            <span>Resumo das minhas escolhas de hoje</span>
-            <span class="badge badge-accent">Abrir</span>
-          </summary>
-          <ul class="summary-list" id="mealSummaryList"></ul>
-        </details>
-
-        <button class="btn btn-ghost" id="resetDayMealsBtn">Limpar marcações do dia</button>
-      </section>
-
-      <!-- ==================== TAB 3: CALENDÁRIO ==================== -->
+      <!-- ==================== TAB 2: CALENDÁRIO ==================== -->
       <section class="tab-panel" id="tab-calendario">
         <div class="stats-strip">
           <div class="stat-card">
@@ -1296,12 +1367,57 @@
         </div>
       </section>
 
+      <!-- ==================== TAB 3: REFEIÇÕES ==================== -->
+      <section class="tab-panel" id="tab-refeicoes">
+        <div class="segmented">
+          <button class="seg-btn" data-profile="presencial">Presencial (Seg–Ter)</button>
+          <button class="seg-btn" data-profile="homeoffice">Home Office (Qua–Dom)</button>
+        </div>
+
+        <div class="quick-trackers">
+          <div class="tracker-card">
+            <div class="water-row">
+              <span style="font-size:12px; font-weight:700;">Água</span>
+              <span style="font-size:12px; font-weight:800; color:var(--accent);"><span id="waterVal">0</span> / 2500 ml</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="waterBar" style="width:0%"></div></div>
+            <div class="water-btns">
+              <button class="mini-btn" id="waterMinus">-250ml</button>
+              <button class="mini-btn accent" id="waterPlus">+250ml</button>
+            </div>
+          </div>
+
+          <div class="tracker-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <button class="creatine-pill" id="creatineBtn">
+              <span>Creatina (3g)</span>
+              <span id="creatineMark">○</span>
+            </button>
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px;">
+              <span class="text-muted">Refeições</span>
+              <strong id="mealsDoneCount" style="color:var(--accent);">0/5</strong>
+            </div>
+          </div>
+        </div>
+
+        <div id="mealsContainer"></div>
+
+        <details class="card collapsible-box" id="mealSummaryBox">
+          <summary>
+            <span>Resumo das minhas escolhas de hoje</span>
+            <span class="badge badge-accent">Abrir</span>
+          </summary>
+          <ul class="summary-list" id="mealSummaryList"></ul>
+        </details>
+
+        <button class="btn btn-ghost" id="resetDayMealsBtn">Limpar marcações do dia</button>
+      </section>
+
       <!-- ==================== TAB 4: PROGRESSO ==================== -->
       <section class="tab-panel" id="tab-progresso">
         <div class="card">
           <div class="card-header" style="margin-bottom:6px;">
             <div class="card-title">Meta de Hipertrofia</div>
-            <span class="badge badge-amber">48,0 kg → 52,0 kg</span>
+            <span class="badge badge-accent">48,0 kg → 52,0 kg</span>
           </div>
           <div class="weight-hero">
             <div>
@@ -1309,11 +1425,11 @@
               <span class="text-muted" style="font-weight:700;"> kg</span>
             </div>
             <div style="text-align:right;">
-              <div class="text-xs" style="color:var(--accent-light); font-weight:700;" id="progGained">+0,0 kg</div>
+              <div class="text-xs" style="color:var(--accent); font-weight:700;" id="progGained">+0,0 kg</div>
               <div class="text-xs text-muted" id="progLeft">Faltam 4,0 kg</div>
             </div>
           </div>
-          <div class="progress-track"><div class="progress-fill amber" id="progWeightBar" style="width:0%"></div></div>
+          <div class="progress-track"><div class="progress-fill" id="progWeightBar" style="width:0%"></div></div>
 
           <div class="chart-box" id="weightChartBox"></div>
 
@@ -1328,8 +1444,8 @@
 
         <div class="card">
           <div class="card-header">
-            <div class="card-title">Resumo de Cargas (PRs)</div>
-            <span class="badge badge-amber">Recordes</span>
+            <div class="card-title">Recordes de Carga (PRs)</div>
+            <span class="badge badge-accent">PR ★</span>
           </div>
           <div class="pr-grid" id="prGrid"></div>
         </div>
@@ -1348,30 +1464,38 @@
       </section>
     </main>
 
-    <!-- FLOATING REST TIMER -->
+    <!-- FLOATING REST TIMER BAR -->
     <div class="rest-bar" id="restBar">
-      <div class="rest-time" id="restDisplay">01:30</div>
-      <div class="rest-btns">
-        <button class="rest-pill-btn" id="restMinus">-15s</button>
-        <button class="rest-pill-btn" id="restPlus">+15s</button>
-        <button class="rest-pill-btn primary" id="restToggle">Pausar</button>
-        <button class="rest-pill-btn" id="restSkip">Pular</button>
+      <div class="rest-bar-row">
+        <div class="rest-info">
+          <span class="rest-label" id="restLabel">Descanso</span>
+          <div class="rest-time" id="restDisplay">01:30</div>
+        </div>
+        <div class="rest-btns">
+          <button class="rest-pill-btn" id="restMinus">-15s</button>
+          <button class="rest-pill-btn" id="restPlus">+15s</button>
+          <button class="rest-pill-btn primary" id="restToggle">Pausar</button>
+          <button class="rest-pill-btn" id="restSkip">Pular</button>
+        </div>
+      </div>
+      <div class="rest-progress-track">
+        <div class="rest-progress-fill" id="restProgress" style="width:100%"></div>
       </div>
     </div>
 
-    <!-- BOTTOM NAVIGATION (4 TABS) -->
+    <!-- BOTTOM NAVIGATION (4 TABS: TREINOS, CALENDÁRIO, REFEIÇÕES, PROGRESSO) -->
     <nav class="bottom-nav">
       <button class="nav-btn active" data-tab="treinos">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M7 7v10M17 7v10M2 10.5v3M22 10.5v3"/></svg>
         <span>Treinos</span>
       </button>
-      <button class="nav-btn" data-tab="refeicoes">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
-        <span>Refeições</span>
-      </button>
       <button class="nav-btn" data-tab="calendario">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
         <span>Calendário</span>
+      </button>
+      <button class="nav-btn" data-tab="refeicoes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+        <span>Refeições</span>
       </button>
       <button class="nav-btn" data-tab="progresso">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
@@ -1392,12 +1516,12 @@
         focus: 'Ênfase em extensão de quadril, Hack e porção superior do glúteo.',
         totalSets: 15, cardio: null,
         exercises: [
-          { id: 'elevacao_pelvica', name: 'Elevação pélvica', sets: 3, reps: '8–10', rest: 150, tip: 'Pausa de 1s no topo apertando o glúteo, sem arquear a lombar.' },
-          { id: 'hack', name: 'Agachamento Hack', sets: 3, reps: '8–12', rest: 150, tip: 'Pés na largura dos ombros, descida profunda e controlada empurrando pelo calcanhar/meio do pé.' },
-          { id: 'bulgaro', name: 'Afundo búlgaro (foco em glúteos)', sets: 2, reps: '10–12', rest: 120, tip: 'Tronco levemente inclinado à frente e passo um pouco mais longo.' },
-          { id: 'extensora_seg', name: 'Cadeira extensora', sets: 2, reps: '12–15', rest: 90, tip: 'Subida firme e descida controlada em 2 segundos.' },
-          { id: 'abdutora', name: 'Cadeira abdutora', sets: 2, reps: '15–20', rest: 60, tip: 'Movimento contínuo sem bater as placas.' },
-          { id: 'panturrilha_pe', name: 'Panturrilha em pé (máquina ou Smith)', sets: 3, reps: '12–15', rest: 60, tip: 'Alongue bem embaixo e segure 1s na contração máxima.' }
+          { id: 'elevacao_pelvica', name: 'Elevação pélvica', type: 'Composto', sets: 3, reps: '8–10', rest: 150, tip: 'Pausa de 1 segundo no topo apertando o glúteo, sem arquear a lombar.' },
+          { id: 'hack', name: 'Agachamento Hack', type: 'Composto', sets: 3, reps: '8–12', rest: 150, tip: 'Pés na largura dos ombros, descida profunda e controlada empurrando pelo calcanhar/meio do pé.' },
+          { id: 'bulgaro', name: 'Afundo búlgaro (foco em glúteos)', type: 'Composto', sets: 2, reps: '10–12', rest: 120, tip: 'Tronco levemente inclinado à frente e passo um pouco mais longo.' },
+          { id: 'extensora_seg', name: 'Cadeira extensora', type: 'Isolador', sets: 2, reps: '12–15', rest: 90, tip: 'Subida firme e descida controlada em 2 segundos.' },
+          { id: 'abdutora', name: 'Cadeira abdutora', type: 'Isolador', sets: 2, reps: '15–20', rest: 75, tip: 'Movimento contínuo sem bater as placas.' },
+          { id: 'panturrilha_pe', name: 'Panturrilha em pé (máquina ou Smith)', type: 'Isolador', sets: 3, reps: '12–15', rest: 60, tip: 'Alongue bem embaixo e segure 1 segundo na contração máxima.' }
         ]
       },
       ter: {
@@ -1406,12 +1530,12 @@
         totalSets: 16,
         cardio: { id: 'cardio_ter', title: 'Cardio pós-treino (15–20 min)', desc: 'Esteira inclinada ou bike em ritmo leve a moderado.' },
         exercises: [
-          { id: 'puxada_pronada', name: 'Puxada alta pronada', sets: 3, reps: '8–12', rest: 120, tip: 'Pegada um pouco além dos ombros, puxando os cotovelos para baixo.' },
-          { id: 'remada_articulada', name: 'Remada articulada com apoio', sets: 3, reps: '8–12', rest: 120, tip: 'Peito firme no apoio (poupa a lombar para quarta). Substituto: remada com halteres no banco inclinado.' },
-          { id: 'pullover', name: 'Pullover na polia', sets: 2, reps: '12–15', rest: 90, tip: 'Braços semiflexionados, focando em alongar e contrair a lateral das costas.' },
-          { id: 'crucifixo_inverso', name: 'Crucifixo inverso (máquina ou polia)', sets: 3, reps: '12–15', rest: 90, tip: 'Essencial para o desenho posterior do ombro; evite encolher o trapézio.' },
-          { id: 'rosca_direta', name: 'Rosca direta', sets: 2, reps: '10–12', rest: 75, tip: 'Cotovelos estáveis ao lado do tronco.' },
-          { id: 'abdominal_polia', name: 'Abdominal na polia', sets: 3, reps: '12–15', rest: 60, tip: 'Carga moderada, flexionando a coluna sem puxar o peso com os braços.' }
+          { id: 'puxada_pronada', name: 'Puxada alta pronada', type: 'Composto', sets: 3, reps: '8–12', rest: 120, tip: 'Pegada um pouco além dos ombros, puxando os cotovelos para baixo.' },
+          { id: 'remada_articulada', name: 'Remada articulada com apoio', type: 'Composto', sets: 3, reps: '8–12', rest: 120, tip: 'Peito firme no apoio (poupa a lombar para quarta). Substituto: remada com halteres no banco inclinado.' },
+          { id: 'pullover', name: 'Pullover na polia', type: 'Isolador', sets: 2, reps: '12–15', rest: 90, tip: 'Braços semiflexionados, focando em alongar e contrair a lateral das costas.' },
+          { id: 'crucifixo_inverso', name: 'Crucifixo inverso (máquina ou polia)', type: 'Isolador', sets: 3, reps: '12–15', rest: 75, tip: 'Essencial para o desenho posterior do ombro; evite encolher o trapézio.' },
+          { id: 'rosca_direta', name: 'Rosca direta', type: 'Isolador', sets: 2, reps: '10–12', rest: 75, tip: 'Cotovelos estáveis ao lado do tronco.' },
+          { id: 'abdominal_polia', name: 'Abdominal na polia', type: 'Isolador', sets: 3, reps: '12–15', rest: 60, tip: 'Carga moderada, flexionando a coluna sem puxar o peso com os braços.' }
         ]
       },
       qua: {
@@ -1419,10 +1543,10 @@
         focus: 'Cadeia posterior completa com estímulo unilateral no Step Up.',
         totalSets: 12, cardio: null,
         exercises: [
-          { id: 'stiff', name: 'Stiff', sets: 3, reps: '8–10', rest: 150, tip: 'Barra rente à perna, quadril indo para trás; pare assim que o quadril parar de recuar.' },
-          { id: 'cadeira_flexora', name: 'Cadeira flexora (bilateral)', sets: 3, reps: '10–12', rest: 90, tip: 'Ajuste o encosto para alongar bem o posterior no início de cada repetição.' },
-          { id: 'step_up', name: 'Step Up (subida no caixote/step)', sets: 3, reps: '10–12 / perna', rest: 120, tip: 'Altura ideal com joelho a ~90°. Segure leve no rack/Smith para equilíbrio, suba fazendo força só com a perna de cima (sem impulso do pé de baixo) e desça devagar.' },
-          { id: 'coice_polia', name: 'Coice na polia', sets: 3, reps: '12–15', rest: 75, tip: 'Tronco estável, estendendo o quadril para trás sem girar a pelve.' }
+          { id: 'stiff', name: 'Stiff', type: 'Composto', sets: 3, reps: '8–10', rest: 150, tip: 'Barra rente à perna, quadril indo para trás; pare assim que o quadril parar de recuar.' },
+          { id: 'cadeira_flexora', name: 'Cadeira flexora (bilateral)', type: 'Isolador', sets: 3, reps: '10–12', rest: 90, tip: 'Ajuste o encosto para alongar bem o posterior no início de cada repetição.' },
+          { id: 'step_up', name: 'Step Up (subida no caixote/step)', type: 'Composto', sets: 3, reps: '10–12 / perna', rest: 120, tip: 'Segure leve no rack/Smith para equilíbrio, suba fazendo força só com a perna de cima (sem impulso) e desça devagar. Altura ideal: joelho ~90°.' },
+          { id: 'coice_polia', name: 'Coice na polia', type: 'Isolador', sets: 3, reps: '12–15', rest: 75, tip: 'Tronco estável, estendendo o quadril para trás sem girar a pelve.' }
         ]
       },
       qui: {
@@ -1431,12 +1555,12 @@
         totalSets: 14,
         cardio: { id: 'cardio_qui', title: 'Cardio pós-treino (15–20 min)', desc: 'Esteira inclinada ou bike em ritmo leve a moderado.' },
         exercises: [
-          { id: 'elevacao_lateral', name: 'Elevação lateral', sets: 3, reps: '12–15', rest: 75, tip: 'Dá a proporção de ombro marcado que valoriza a cintura e as costas.' },
-          { id: 'remada_aberta', name: 'Remada aberta (máquina ou polia baixa)', sets: 3, reps: '10–12', rest: 120, tip: 'Cotovelos abertos (~45°–60°), segurando 1s com as escápulas fechadas (chave do efeito borboleta).' },
-          { id: 'supino_maquina', name: 'Supino máquina', sets: 2, reps: '10–12', rest: 120, tip: 'Controle na descida, escápulas encaixadas no banco.' },
-          { id: 'desenvolvimento', name: 'Desenvolvimento máquina', sets: 2, reps: '8–12', rest: 120, tip: 'Amplitude segura sem jogar os ombros para as orelhas.' },
-          { id: 'triceps_corda', name: 'Tríceps corda', sets: 2, reps: '10–15', rest: 75, tip: 'Abra a corda no final da extensão mantendo cotovelos fixos.' },
-          { id: 'rosca_martelo', name: 'Rosca martelo', sets: 2, reps: '10–12', rest: 75, tip: 'Execução limpa sem balançar o tronco.' }
+          { id: 'elevacao_lateral', name: 'Elevação lateral', type: 'Isolador', sets: 3, reps: '12–15', rest: 75, tip: 'Dá a proporção de ombro marcado que valoriza a cintura e as costas.' },
+          { id: 'remada_aberta', name: 'Remada aberta (máquina ou polia baixa)', type: 'Composto', sets: 3, reps: '10–12', rest: 120, tip: 'Cotovelos abertos (~45°–60°), segurando 1 segundo com as escápulas fechadas (chave do efeito borboleta).' },
+          { id: 'supino_maquina', name: 'Supino máquina', type: 'Composto', sets: 2, reps: '10–12', rest: 120, tip: 'Controle na descida, escápulas encaixadas no banco.' },
+          { id: 'desenvolvimento', name: 'Desenvolvimento máquina', type: 'Composto', sets: 2, reps: '8–12', rest: 120, tip: 'Amplitude segura sem jogar os ombros para as orelhas.' },
+          { id: 'triceps_corda', name: 'Tríceps corda', type: 'Isolador', sets: 2, reps: '10–15', rest: 75, tip: 'Abra a corda no final da extensão mantendo cotovelos fixos.' },
+          { id: 'rosca_martelo', name: 'Rosca martelo', type: 'Isolador', sets: 2, reps: '10–12', rest: 75, tip: 'Execução limpa sem balançar o tronco.' }
         ]
       },
       sex: {
@@ -1444,19 +1568,19 @@
         focus: 'Estímulo principal de quadríceps no Smith e fechamento de glúteos.',
         totalSets: 14, cardio: null,
         exercises: [
-          { id: 'smith', name: 'Agachamento no Smith', sets: 3, reps: '8–10', rest: 150, tip: 'Pés levemente à frente, descida profunda e controlada.' },
-          { id: 'afundo_reverso', name: 'Afundo reverso no Smith', sets: 2, reps: '10–12 / perna', rest: 120, tip: 'Aproveita o mesmo aparelho logo após o agachamento, com mais estabilidade.' },
-          { id: 'extensora_sex', name: 'Cadeira extensora', sets: 2, reps: '12–15', rest: 90, tip: 'Foco em contração máxima no topo.' },
-          { id: 'abducao_polia', name: 'Abdução de quadril na polia', sets: 2, reps: '12–15', rest: 75, tip: 'Tronco estável, levando a perna na diagonal sem inclinar o corpo.' },
-          { id: 'elevacao_pelvica_sex', name: 'Elevação pélvica (bilateral)', sets: 2, reps: '10–12', rest: 120, tip: 'Mantém boa carga e qualidade no fim do treino.' },
-          { id: 'panturrilha_sentada', name: 'Panturrilha sentada ou no leg press', sets: 3, reps: '12–15', rest: 60, tip: 'Amplitude completa, sem dar impulso no fundo do movimento.' }
+          { id: 'smith', name: 'Agachamento no Smith', type: 'Composto', sets: 3, reps: '8–10', rest: 150, tip: 'Pés levemente à frente, descida profunda e controlada.' },
+          { id: 'afundo_reverso', name: 'Afundo reverso no Smith', type: 'Composto', sets: 2, reps: '10–12 / perna', rest: 120, tip: 'Aproveita o mesmo aparelho logo após o agachamento, com mais estabilidade.' },
+          { id: 'extensora_sex', name: 'Cadeira extensora', type: 'Isolador', sets: 2, reps: '12–15', rest: 90, tip: 'Foco em contração máxima no topo.' },
+          { id: 'abducao_polia', name: 'Abdução de quadril na polia', type: 'Isolador', sets: 2, reps: '12–15', rest: 75, tip: 'Tronco estável, levando a perna na diagonal sem inclinar o corpo.' },
+          { id: 'elevacao_pelvica_sex', name: 'Elevação pélvica (bilateral)', type: 'Composto', sets: 2, reps: '10–12', rest: 120, tip: 'Mantém boa carga e qualidade no fim do treino.' },
+          { id: 'panturrilha_sentada', name: 'Panturrilha sentada ou no leg press', type: 'Isolador', sets: 3, reps: '12–15', rest: 60, tip: 'Amplitude completa, sem dar impulso no fundo do movimento.' }
         ]
       },
       sab: {
         short: 'Sáb', title: 'Sábado — Descanso Ativo (Opcional)',
         focus: 'Recuperação ativa sem prejudicar o ganho de peso.',
         totalSets: 0,
-        cardio: { id: 'cardio_sab', title: 'Cardio leve opcional (20 min)', desc: 'Caminhada, esteira inclinada ou bike leve. Se o peso na balança (48 kg → 52 kg) demorar a subir, pule este cardio antes de mexer no treino de força.' },
+        cardio: { id: 'cardio_sab', title: 'Cardio leve opcional (20 min)', desc: 'Se o peso na balança (48 kg → 52 kg) demorar a subir, corte este cardio extra de sábado antes de mexer no treino de força.' },
         exercises: []
       }
     };
@@ -1477,67 +1601,67 @@
       {
         id: 'prot', label: 'Proteína (escolha 1)', optional: false,
         options: [
-          '1 filé médio frango grelhado (120g)',
-          '1 bife bovino grelhado - coxão mole/patinho (120g)',
-          '4 col. sopa cheias frango em cubos (120g)',
-          '4 col. sopa cheias carne moída refogada - coxão mole/patinho (120g)',
-          '4 col. sopa cheias frango desfiado (120g)',
-          '1 col. servir cheia ostrinha da sobrecoxa coz./assada (120g)',
-          '1,5 filé médio lombo suíno grelhado (120g)',
-          '1 filé grande picanha suína grelhada/assada (120g)',
-          '1,5 fatias peq. filé mignon suíno assado (120g)',
-          '2 ovos médios cozidos/omelete (90g)',
-          '1 filé grande peixe (pescada, tilápia, truta, salmão, atum, merluza) assado/grelhado/empanado assado (130g)'
-        ]
-      },
-      {
-        id: 'carb', label: 'Carboidrato (escolha 1)', optional: false,
-        options: [
-          '4 batatas inglesas peq. coz./assada/purê (280g)',
-          '2,5 fatias médias batata doce coz./assada/purê (175g)',
-          '2,5 col. arroz cheias arroz branco/integral (113g)',
-          '1 pegador raso macarrão cozido (110g)',
-          '2,5 pedaços peq. mandioca coz./assada/purê (125g)'
-        ]
-      },
-      {
-        id: 'feijao', label: 'Feijão', optional: true,
-        options: ['1 concha média feijão cozido - preto, carioca, branco ou fradinho (90g)']
-      },
-      {
-        id: 'legumes', label: 'Legumes (escolha 1)', optional: false,
-        options: [
-          '1 col. servir cheia brócolis (100g)',
-          '1 col. servir cheia couve-flor (100g)',
-          '1 col. servir cheia chuchu (100g)',
-          '1 col. servir cheia cenoura (80g)',
-          '1 col. servir rasa vagem (80g)',
-          '1 col. servir abobrinha italiana (100g)',
-          '1 col. servir rasa beterraba cozida (80g)'
+          'Filé de frango grelhado (120g)',
+          'Bife coxão mole/patinho (120g)',
+          'Frango em cubos 4 col. sopa (120g)',
+          'Carne moída refogada 4 col. sopa (120g)',
+          'Frango desfiado 4 col. sopa (120g)',
+          'Ostrinha sobrecoxa (120g)',
+          'Lombo suíno 1,5 filé (120g)',
+          'Picanha suína 1 filé (120g)',
+          'Filé mignon suíno 1,5 fatias (120g)',
+          '2 ovos cozidos/omelete (90g)',
+          'Peixe 1 filé grande 130g (tilápia/pescada/truta/salmão/atum/merluza)'
         ]
       },
       {
         id: 'molho', label: 'Molho', optional: true,
         options: [
-          '1 col. sopa rasa maionese caseira (20g)',
-          '2 col. sopa cheias molho Caesar (28g)',
+          '1 col. sopa maionese caseira (20g)',
+          '2 col. sopa molho Caesar (28g)',
           '2 col. sopa molho iogurte light (30g)',
-          '1/2 porção molho mostarda e mel (34g)'
+          '1/2 porção mostarda e mel (34g)'
+        ]
+      },
+      {
+        id: 'carb', label: 'Carboidrato (escolha 1)', optional: false,
+        options: [
+          '4 batatas inglesas peq. (280g)',
+          '2,5 fatias batata doce (175g)',
+          '2,5 col. cheias arroz branco/integral (113g)',
+          '1 pegador raso macarrão (110g)',
+          '2,5 pedaços mandioca (125g)'
+        ]
+      },
+      {
+        id: 'feijao', label: 'Feijão', optional: true,
+        options: ['1 concha média feijão cozido (90g)']
+      },
+      {
+        id: 'legumes', label: 'Legumes (escolha 1)', optional: false,
+        options: [
+          'Brócolis (100g)',
+          'Couve-flor (100g)',
+          'Chuchu (100g)',
+          'Cenoura (80g)',
+          'Vagem (80g)',
+          'Abobrinha italiana (100g)',
+          'Beterraba (80g)'
         ]
       },
       {
         id: 'bebida', label: 'Bebida', optional: true,
         options: [
-          '1 copo americano suco (maracujá, morango, acerola, frutas vermelhas - 200ml)',
-          '1 copo americano água com gás + limão'
+          'Suco 200ml (maracujá/morango/acerola/frutas verm.)',
+          'Água com gás + limão (200ml)'
         ]
       }
     ];
 
-    const ALMOCO_NOTE = 'Salada de folhas à vontade (alface, rúcula, agrião, acelga, couve) com sal, limão e temperos naturais (azeite máx. 3g / 1 col. chá rasa). Cocção com azeite (preferencial), podendo intercalar óleo de soja e manteiga com moderação. Batatas e legumes calculados cozidos (pode refogar ou fazer purê depois). No macarrão pode acrescentar molho de tomate natural.';
+    const ALMOCO_NOTE = 'Folhas à vontade (alface, rúcula, agrião, acelga, couve; azeite máx. 3g = 1 col. chá rasa). Cocção com azeite, sal e temperos naturais (intercalar óleo/manteiga com moderação). Batatas e legumes calculados cozidos (pode refogar ou fazer purê). Macarrão pode ter molho de tomate natural.';
 
     const PAPA_BANANA_SLOTS = [
-      { id: 'base', label: 'Base (fixo)', fixed: true, options: ['2 bananas prata cruas (130g) + 1 col. sopa rasa farelo de aveia ou aveia em flocos (10g)'] },
+      { id: 'base', label: 'Base (fixo)', fixed: true, options: ['2 bananas prata cruas (130g) + 1 col. sopa aveia/farelo (10g)'] },
       { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['1/2 scoop whey protein (15g)', '1,5 col. sopa cheia leite em pó desnatado (15g)'] },
       { id: 'doce', label: 'Doce (escolha 1)', optional: false, options: ['1 col. sopa doce de leite (20g)', '1 col. sopa rasa geleia de frutas (20g)', '1,5 col. sopa mel (25g)'] },
       { id: 'extra', label: 'Extra', optional: true, options: ['1 col. sopa rasa cacau em pó 70–100% (10g)'] }
@@ -1549,22 +1673,22 @@
           id: 'p_cafe', title: 'Café da Manhã',
           options: [
             {
-              id: 'opt1', label: 'Opção 1: Pão/Patê',
+              id: 'opt1', label: 'Opção 1: Pão + Patê',
               slots: [
-                { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão de forma trad./integral (50g)', '1 pão francês (50g)', '1 pão sírio ou Rap10 (40g)'] },
-                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['5 col. sopa rasas patê de frango (100g)', '5 col. sopa rasas patê de atum (100g)'] },
-                { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 banana prata crua (65g)', '1 maçã fuji média c/ casca (130g)', '1 pera média (110g)'] },
-                { id: 'salada', label: 'Salada', optional: true, options: ['Folhas (alface, rúcula), cebola roxa, tomate, cenoura ralada'] },
-                { id: 'bebida', label: 'Bebida', optional: true, options: ['1 copo duplo suco (acerola, maracujá, frutas vermelhas - 250ml)', '1 xíc. chá (maçã, maçã c/ canela, morango, frutas vermelhas, capim-limão, hibisco - 250ml)'] }
+                { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão de forma trad/integral (50g)', '1 pão francês (50g)', '1 pão sírio ou Rap10 (40g)'] },
+                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['5 col. sopa patê de frango (100g)', '5 col. sopa patê de atum (100g)'] },
+                { id: 'salada', label: 'Salada', optional: true, options: ['Alface, rúcula, cebola roxa, tomate, cenoura ralada'] },
+                { id: 'bebida', label: 'Bebida', optional: true, options: ['Suco 250ml (acerola/maracujá/frutas verm.)', 'Chá 250ml (maçã/canela/morango/hibisco/capim limão)'] },
+                { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 banana prata (65g)', '1 maçã fuji média c/ casca (130g)', '1 pera média (110g)'] }
               ]
             },
             {
               id: 'opt2', label: 'Opção 2: Overnight',
               note: 'Pode substituir o iogurte + whey por bebida láctea proteica ou iogurte proteico (15–20g de proteína).',
               slots: [
-                { id: 'base', label: 'Base (fixo)', fixed: true, options: ['1 porção de overnight proteico (245g)'] },
-                { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 maçã fuji média (130g)', '1 pera média (110g)', '1 kiwi médio (76g)', '4 morangos grandes (80g)', '1/2 cacho peq. uva (85g)', '1 banana prata (65g)', '1/2 mamão papaia (100g)', '2 fatias peq. melão (140g)', '1,5 fatia peq. melancia (150g)'] },
-                { id: 'comp', label: 'Complemento (fixo)', fixed: true, options: ['1 col. sopa rasa geleia de frutas (20g)'] }
+                { id: 'base', label: 'Base (fixo)', fixed: true, options: ['1 porção overnight proteico (245g)'] },
+                { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['Maçã fuji (130g)', 'Pera (110g)', 'Kiwi (76g)', '4 morangos grandes (80g)', '1/2 cacho uva (85g)', '1 banana prata (65g)', '1/2 mamão papaia (100g)', '2 fatias melão (140g)', '1,5 fatia melancia (150g)'] },
+                { id: 'extra', label: 'Extra (fixo)', fixed: true, options: ['1 col. sopa rasa geleia de frutas (20g)'] }
               ]
             }
           ]
@@ -1578,14 +1702,14 @@
           options: [
             {
               id: 'opt1', label: 'Opção 1: Papa de Banana',
-              note: 'Amassar a banana com canela e depois adicionar os outros ingredientes. Misturar até formar uma papa. (Marcas citadas de whey: Bold, Growth, Probiótica, Best Whey, Integralmedica, Black Skull ou similar).',
+              note: 'Amassar a banana com canela e misturar os outros ingredientes até formar uma papa.',
               slots: PAPA_BANANA_SLOTS
             },
             {
               id: 'opt2', label: 'Opção 2: Toast Doce',
               note: 'Pode assar o toast.',
               slots: [
-                { id: 'base', label: 'Base (escolha 1)', optional: false, options: ['1 fatia pão de forma integral (25g)', '1/2 pão francês (25g)'] },
+                { id: 'base', label: 'Base (escolha 1)', optional: false, options: ['1 fatia pão integral (25g)', '1/2 pão francês (25g)'] },
                 { id: 'fruta', label: 'Fruta (fixo)', fixed: true, options: ['1 banana prata crua (65g)'] },
                 { id: 'doce', label: 'Doce (escolha 1)', optional: false, options: ['1 col. sopa doce de leite (20g)', '1 col. sopa rasa geleia de frutas (20g)', '1,5 col. sopa mel (25g)'] },
                 { id: 'extra', label: 'Extra', optional: true, options: ['1 col. sopa rasa cacau em pó 70–100% (10g)'] }
@@ -1596,10 +1720,10 @@
         {
           id: 'p_pos', title: 'Pós-Treino',
           options: [{
-            id: 'opt1', label: 'Proteína Prática',
+            id: 'opt1', label: 'Proteína',
             slots: [{
-              id: 'prot', label: 'Proteína prática (escolha 1)', optional: false,
-              options: ['1 sachê whey protein (30g)', '1 bebida láctea proteica 15–20g prot. (200–250ml)', '1 iogurte proteico 15–20g prot. (140g)', '1 isotônico proteico JUNGLE (250–500ml)']
+              id: 'prot', label: 'Proteína (escolha 1)', optional: false,
+              options: ['1 sachê whey protein (30g)', 'Bebida láctea proteica 15–20g prot. (200–250ml)', 'Iogurte proteico 15–20g prot. (140g)', 'Isotônico proteico JUNGLE (250–500ml)']
             }]
           }]
         },
@@ -1610,12 +1734,12 @@
             {
               id: 'opt2', label: 'Opção 2: Lanche Rápido',
               slots: [
-                { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão de forma trad./integral (50g)', '1 pão francês (50g)', '1 pão sírio (60g)', '1 Rap10 (40g)', '1 baguete pequena 15cm (30g)', '1,5 porção cuscuz de milho p/ lanches (45g)'] },
-                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['3 ovos médios cozidos - 3 claras + 2 gemas (125g)', '6 col. sopa rasas patê de frango (120g)', '6 col. sopa rasas patê de atum (120g)', '6 col. sopa rasas frango desfiado (120g)', '6 col. sopa rasas carne moída refogada (120g)'] },
-                { id: 'queijo', label: 'Queijo (escolha 1)', optional: false, options: ['1 col. sopa rasa requeijão light (15g)', '1 fatia média mozarela (20g)', '1 fatia ou 2 bolinhas mozarela de búfala (20g)'] },
-                { id: 'molho', label: 'Molho (escolha 1)', optional: false, options: ['1 col. sopa rasa maionese caseira (20g)', '1 col. sopa rasa homus de grão de bico (20g)', '1/2 porção molho mostarda e mel (33g)', '3 col. sopa molho iogurte light (45g)'] },
+                { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão forma trad/integral (50g)', '1 pão francês (50g)', '1 pão sírio (60g)', 'Rap10 (40g)', '1 baguete pequena 15cm (30g)', '1,5 porção cuscuz (45g)'] },
+                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['3 ovos cozidos - 3 claras + 2 gemas (125g)', '6 col. sopa patê de frango (120g)', '6 col. sopa patê de atum (120g)', '6 col. sopa frango desfiado (120g)', '6 col. sopa carne moída refogada (120g)'] },
+                { id: 'queijo', label: 'Queijo/Cremoso (escolha 1)', optional: false, options: ['1 col. sopa requeijão light (15g)', '1 fatia mozarela (20g)', 'Mozarela de búfala 1 fatia ou 2 bolinhas (20g)'] },
+                { id: 'molho', label: 'Molho (escolha 1)', optional: false, options: ['1 col. sopa maionese caseira (20g)', '1 col. sopa homus (20g)', '1/2 porção mostarda e mel (33g)', '3 col. sopa molho iogurte light (45g)'] },
                 { id: 'salada', label: 'Salada', optional: true, options: ['Tomate, cenoura ralada, alface, rúcula, pepino'] },
-                { id: 'bebida', label: 'Bebida', optional: true, options: ['200ml água com gás + limão', '1 copo americano suco (maracujá, morango, acerola, frutas vermelhas - 200ml)'] }
+                { id: 'bebida', label: 'Bebida', optional: true, options: ['Água com gás + limão (200ml)', 'Suco 200ml (maracujá/morango/acerola/frutas verm.)'] }
               ]
             }
           ]
@@ -1627,12 +1751,12 @@
           options: [{
             id: 'opt1', label: 'Café Home Office',
             slots: [
-              { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão de forma trad./integral (50g)', '1 pão francês (50g)'] },
-              { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['4 col. sopa rasas patê de frango (80g)', '4 col. sopa rasas patê de atum (80g)', '4 col. sopa rasas frango desfiado (80g)', '2 ovos cozidos ou mexidos (90g)', '4 col. sopa rasas queijo cottage (80g)'] },
-              { id: 'queijo', label: 'Queijo', optional: true, options: ['1 col. sopa rasa requeijão light (15g)', '1 col. sopa rasa creme de ricota light (20g)', '1 fatia média mozarela (20g)'] },
-              { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 banana prata crua (65g)', '1 maçã fuji média c/ casca (130g)', '1 pera média (110g)', '1 laranja média (180g)'] },
-              { id: 'fibra', label: 'Fibra (escolha 1)', optional: false, options: ['1 col. sopa rasa semente de chia (10g)', '1 col. sopa rasa aveia em flocos (10g)'] },
-              { id: 'bebida', label: 'Bebida', optional: true, options: ['1 xíc. chá (maçã, maçã c/ canela, capim-limão, morango, frutas vermelhas, hortelã - 250ml)', '1 copo pequeno cheio café (200ml)'] }
+              { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['2 fatias pão forma trad/integral (50g)', '1 pão francês (50g)'] },
+              { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['4 col. sopa patê de frango (80g)', '4 col. sopa patê de atum (80g)', '4 col. sopa frango desfiado (80g)', '2 ovos cozidos/mexidos (90g)', '4 col. sopa queijo cottage (80g)'] },
+              { id: 'extra', label: 'Extra', optional: true, options: ['1 col. sopa requeijão light (15g)', '1 col. sopa creme de ricota light (20g)', '1 fatia mozarela (20g)'] },
+              { id: 'bebida', label: 'Bebida', optional: true, options: ['1 xícara chá (250ml)', '1 copo pequeno café (200ml)'] },
+              { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 banana prata (65g)', '1 maçã fuji (130g)', '1 pera (110g)', '1 laranja (180g)'] },
+              { id: 'fibra', label: 'Fibra (escolha 1)', optional: false, options: ['1 col. sopa chia (10g)', '1 col. sopa aveia em flocos (10g)'] }
             ]
           }]
         },
@@ -1644,21 +1768,21 @@
           }]
         },
         {
-          id: 'h_lanche', title: 'Lanche da Tarde / Pré-Treino',
+          id: 'h_lanche', title: 'Lanche / Pré-Treino',
           options: [
             {
-              id: 'opt1', label: 'Dia de Treino (Pré-Treino)',
+              id: 'opt1', label: 'Dia de Treino (Papa)',
               note: 'Amassar a banana com canela e misturar os demais ingredientes até formar uma papa.',
               slots: PAPA_BANANA_SLOTS
             },
             {
               id: 'opt2', label: 'Dia Sem Treino (Lanche)',
-              note: 'Opção indicada para os dias sem treino (ex.: sábado e domingo).',
+              note: 'Indicado para os dias sem treino.',
               slots: [
-                { id: 'carb', label: 'Carboidrato (escolha 1)', optional: false, options: ['60g tapioca de goma', '2 porções cuscuz de milho p/ lanches (60g)'] },
-                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['4 col. sopa rasas patê de frango (80g)', '4 col. sopa rasas patê de atum (80g)', '4 col. sopa rasas frango desfiado (80g)', '2 ovos cozidos ou mexidos (90g)', '4 col. sopa rasas queijo cottage (80g)'] },
-                { id: 'queijo', label: 'Queijo', optional: true, options: ['1 col. sopa rasa requeijão light (15g)', '1 col. sopa rasa creme de ricota light (20g)', '1 fatia média mozarela (20g)'] },
-                { id: 'bebida', label: 'Bebida', optional: true, options: ['1 xíc. chá (maçã, maçã c/ canela, capim-limão, morango, frutas vermelhas, hortelã - 250ml)'] }
+                { id: 'base', label: 'Base (escolha 1)', optional: false, options: ['60g tapioca de goma', '2 porções cuscuz (60g)'] },
+                { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['4 col. sopa patê de frango (80g)', '4 col. sopa patê de atum (80g)', '4 col. sopa frango desfiado (80g)', '2 ovos cozidos/mexidos (90g)', '4 col. sopa queijo cottage (80g)'] },
+                { id: 'extra', label: 'Extra', optional: true, options: ['1 col. sopa requeijão light (15g)', '1 col. sopa creme de ricota light (20g)', '1 fatia mozarela (20g)'] },
+                { id: 'bebida', label: 'Bebida', optional: true, options: ['1 xícara chá (250ml)'] }
               ]
             }
           ]
@@ -1675,9 +1799,9 @@
           options: [{
             id: 'opt1', label: 'Ceia Proteica',
             slots: [
-              { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['1 sachê whey protein (30g)', '2 ovos médios cozidos/mexidos (90g)', '1 bebida láctea proteica 15–20g prot. (200–250ml)', '1 iogurte proteico 15g prot. (140g)'] },
-              { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 maçã fuji pequena (80g)', '1 kiwi médio (76g)', '4 morangos grandes (80g)', '1/2 cacho peq. uva (85g)', '1 banana prata (65g)', '1/2 mamão papaia (100g)', '1 fatia média melão (100g)', '1 fatia peq. melancia (100g)'] },
-              { id: 'fibra', label: 'Fibra (fixo)', fixed: true, options: ['1 col. sopa rasa semente de chia (10g)'] }
+              { id: 'prot', label: 'Proteína (escolha 1)', optional: false, options: ['1 sachê whey protein (30g)', '2 ovos cozidos/mexidos (90g)', 'Bebida láctea proteica 15–20g prot. (200–250ml)', 'Iogurte proteico 15g prot. (140g)'] },
+              { id: 'fruta', label: 'Fruta (escolha 1)', optional: false, options: ['1 maçã fuji peq. (80g)', '1 kiwi (76g)', '4 morangos grandes (80g)', '1/2 cacho uva (85g)', '1 banana prata (65g)', '1/2 mamão papaia (100g)', '1 fatia média melão (100g)', '1 fatia peq. melancia (100g)'] },
+              { id: 'fibra', label: 'Fibra (fixo)', fixed: true, options: ['1 col. sopa rasa chia (10g)'] }
             ]
           }]
         }
@@ -1687,7 +1811,7 @@
     /* ========================================================================
        3. UTILITÁRIOS DE DATA & ESTADO (LOCALSTORAGE)
        ======================================================================== */
-    const STORAGE_KEY = 'meu_plano_hipertrofia_v2';
+    const STORAGE_KEY = 'meu_plano_hipertrofia_v3';
 
     function getLocalDateStr(d = new Date()) {
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -1713,14 +1837,14 @@
         theme: 'dark',
         selectedDay: defaultWorkoutDay(),
         mealProfile: defaultMealProfile(),
-        loads: {},           // { exId: { weight, pr, lastWeight } }
-        setsDone: {},        // { exId: boolean[] }
-        cardioDone: {},      // { cardioId: boolean }
-        calendar: {},        // { 'YYYY-MM-DD': { status: 'treino'|'cardio'|'descanso', note: '' } }
+        loads: {},
+        setsDoneByDate: {},
+        cardioDone: {},
+        calendar: {},
         dailyDate: today,
-        mealOptTab: {},      // { mealId: 'opt1'|'opt2' }
-        mealChoices: {},     // { 'mealId__optId__slotId': 'option text' }
-        mealsDone: {},       // { mealId: boolean }
+        mealOptTab: {},
+        mealChoices: {},
+        mealsDone: {},
         waterMl: 0,
         creatineDone: false,
         weights: [{ date: today, weight: 48.0 }]
@@ -1731,7 +1855,7 @@
 
     function loadState() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('meu_plano_hipertrofia_v2');
         if (!raw) return createInitialState();
         const parsed = { ...createInitialState(), ...JSON.parse(raw) };
         const today = getLocalDateStr();
@@ -1758,7 +1882,7 @@
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => el.classList.remove('show'), 2300);
+      toastTimeout = setTimeout(() => el.classList.remove('show'), 2600);
     }
 
     /* ========================================================================
@@ -1766,7 +1890,7 @@
        ======================================================================== */
     function applyTheme() {
       document.documentElement.setAttribute('data-theme', state.theme);
-      document.querySelector('meta[name="theme-color"]').setAttribute('content', state.theme === 'dark' ? '#0D1110' : '#F7F8F7');
+      document.querySelector('meta[name="theme-color"]').setAttribute('content', state.theme === 'dark' ? '#0E0E12' : '#FCF9FA');
       document.getElementById('themeIcon').innerHTML = state.theme === 'dark'
         ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
         : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
@@ -1781,11 +1905,9 @@
     function switchTab(tab) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tab}`));
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
-      if (tab !== 'treinos') document.getElementById('restBar').classList.remove('visible');
-      else if (restRemaining > 0 && restInterval) document.getElementById('restBar').classList.add('visible');
 
-      if (tab === 'refeicoes') renderMeals();
       if (tab === 'calendario') renderCalendar();
+      if (tab === 'refeicoes') renderMeals();
       if (tab === 'progresso') renderProgress();
     }
 
@@ -1793,37 +1915,53 @@
     document.getElementById('headerGoalBtn').addEventListener('click', () => switchTab('progresso'));
 
     /* ========================================================================
-       5. TIMER DE DESCANSO (WEB AUDIO + VIBRATE)
+       5. TIMER DE DESCANSO (PAINEL TOPO + BARRA FLUTUANTE + ÁUDIO + VIBRAÇÃO)
        ======================================================================== */
+    let restTotal = 0;
     let restRemaining = 0;
     let restInterval = null;
+    let restActiveLabel = 'Descanso';
 
     function playChime() {
       try {
         const Ctx = window.AudioContext || window.webkitAudioContext;
         const ctx = new Ctx();
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(784, ctx.currentTime);
-        gain.gain.setValueAtTime(0.14, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-        osc.stop(ctx.currentTime + 0.5);
+        const now = ctx.currentTime;
+        [660, 880].forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + i * 0.16);
+          gain.gain.setValueAtTime(0.14, now + i * 0.16);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.16 + 0.35);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + i * 0.16);
+          osc.stop(now + i * 0.16 + 0.36);
+        });
       } catch {}
     }
 
-    function updateRestUI() {
-      const m = String(Math.floor(restRemaining / 60)).padStart(2, '0');
-      const s = String(restRemaining % 60).padStart(2, '0');
-      document.getElementById('restDisplay').textContent = `${m}:${s}`;
-      document.getElementById('restToggle').textContent = restInterval ? 'Pausar' : 'Retomar';
+    function fmtClock(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
     }
 
-    function startRestTimer(seconds) {
+    function updateRestUI() {
+      const formatted = fmtClock(restRemaining);
+      document.getElementById('restDisplay').textContent = formatted;
+      document.getElementById('restLabel').textContent = restActiveLabel;
+      document.getElementById('restToggle').textContent = restInterval ? 'Pausar' : 'Retomar';
+      document.getElementById('topRestClock').textContent = restRemaining > 0 ? formatted : 'Pronto';
+      const pct = restTotal > 0 ? Math.max(0, Math.min(100, (restRemaining / restTotal) * 100)) : 0;
+      document.getElementById('restProgress').style.width = `${pct}%`;
+    }
+
+    function startRestTimer(seconds, label = 'Descanso') {
+      restTotal = seconds;
       restRemaining = seconds;
+      restActiveLabel = label;
       clearInterval(restInterval);
       document.getElementById('restBar').classList.add('visible');
       restInterval = setInterval(() => {
@@ -1833,24 +1971,51 @@
           restInterval = null;
           restRemaining = 0;
           playChime();
-          if (navigator.vibrate) navigator.vibrate([160, 80, 160]);
-          showToast('Descanso concluído! Bora para a próxima série.');
-          setTimeout(() => { if (!restInterval) document.getElementById('restBar').classList.remove('visible'); }, 2200);
+          if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
+          showToast('Descanso finalizado! Próxima série');
+          setTimeout(() => {
+            if (!restInterval && restRemaining === 0) {
+              document.getElementById('restBar').classList.remove('visible');
+              document.getElementById('topRestClock').textContent = 'Pronto';
+            }
+          }, 2600);
         }
         updateRestUI();
       }, 1000);
       updateRestUI();
     }
 
-    document.getElementById('restMinus').addEventListener('click', () => { restRemaining = Math.max(5, restRemaining - 15); updateRestUI(); });
-    document.getElementById('restPlus').addEventListener('click', () => { restRemaining += 15; updateRestUI(); });
+    document.querySelectorAll('[data-preset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const secs = Number(btn.dataset.preset);
+        startRestTimer(secs, `Descanso (${btn.textContent})`);
+      });
+    });
+
+    document.getElementById('restMinus').addEventListener('click', () => {
+      restRemaining = Math.max(5, restRemaining - 15);
+      updateRestUI();
+    });
+    document.getElementById('restPlus').addEventListener('click', () => {
+      restRemaining += 15;
+      if (restRemaining > restTotal) restTotal = restRemaining;
+      updateRestUI();
+    });
     document.getElementById('restToggle').addEventListener('click', () => {
-      if (restInterval) { clearInterval(restInterval); restInterval = null; updateRestUI(); }
-      else if (restRemaining > 0) startRestTimer(restRemaining);
+      if (restInterval) {
+        clearInterval(restInterval);
+        restInterval = null;
+        updateRestUI();
+      } else if (restRemaining > 0) {
+        startRestTimer(restRemaining, restActiveLabel);
+      }
     });
     document.getElementById('restSkip').addEventListener('click', () => {
-      clearInterval(restInterval); restInterval = null; restRemaining = 0;
+      clearInterval(restInterval);
+      restInterval = null;
+      restRemaining = 0;
       document.getElementById('restBar').classList.remove('visible');
+      document.getElementById('topRestClock').textContent = 'Pronto';
     });
 
     /* ========================================================================
@@ -1862,10 +2027,12 @@
     }
 
     function getSets(ex) {
-      if (!state.setsDone[ex.id] || state.setsDone[ex.id].length !== ex.sets) {
-        state.setsDone[ex.id] = Array(ex.sets).fill(false);
+      const today = getLocalDateStr();
+      if (!state.setsDoneByDate[today]) state.setsDoneByDate[today] = {};
+      if (!state.setsDoneByDate[today][ex.id] || state.setsDoneByDate[today][ex.id].length !== ex.sets) {
+        state.setsDoneByDate[today][ex.id] = Array(ex.sets).fill(false);
       }
-      return state.setsDone[ex.id];
+      return state.setsDoneByDate[today][ex.id];
     }
 
     function renderWorkouts() {
@@ -1890,18 +2057,16 @@
 
       document.getElementById('workoutHero').innerHTML = `
         <div class="card workout-hero">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:6px;">
-            <h2>${day.title}</h2>
-          </div>
+          <div style="margin-bottom:5px;"><h2>${day.title}</h2></div>
           <div class="text-xs text-muted" style="margin-bottom:10px;">${day.focus}</div>
           <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:${day.totalSets ? '10px' : '0'};">
             ${day.totalSets ? `<span class="badge badge-accent">${day.totalSets} séries</span>` : ''}
-            ${day.cardio ? `<span class="badge badge-amber">+ Cardio</span>` : ''}
+            ${day.cardio ? `<span class="badge badge-lilac">+ Cardio</span>` : ''}
           </div>
           ${day.totalSets ? `
             <div style="display:flex; justify-content:space-between; font-size:11.5px; margin-bottom:5px;">
               <span class="text-muted">Progresso do treino</span>
-              <strong style="color:var(--accent-light)">${doneSets}/${day.totalSets} (${pct}%)</strong>
+              <strong style="color:var(--accent)">${doneSets}/${day.totalSets} (${pct}%)</strong>
             </div>
             <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
           ` : ''}
@@ -1919,12 +2084,13 @@
               <div>
                 <div class="ex-name">${ex.name}</div>
                 <div class="ex-meta">
+                  <span class="badge ${ex.type === 'Composto' ? 'badge-accent' : 'badge-lilac'}">${ex.type}</span>
                   <span class="badge badge-neutral">${ex.sets}× ${ex.reps}</span>
                   <span class="badge badge-neutral">Desc. ${ex.rest}s</span>
-                  ${isPR ? '<span class="badge badge-amber">PR ★</span>' : ''}
+                  ${isPR ? '<span class="badge badge-accent">PR ★</span>' : ''}
                 </div>
               </div>
-              <button class="tip-btn" data-tip="${ex.id}" aria-label="Dica">
+              <button class="tip-btn" data-tip="${ex.id}" aria-label="Dica técnica">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
               </button>
             </div>
@@ -1938,13 +2104,13 @@
               </div>
               <div class="sets-group">
                 ${sets.map((done, i) => `
-                  <button class="set-circle ${done ? 'done' : ''}" data-set="${ex.id}" data-idx="${i}" data-rest="${ex.rest}">${i + 1}</button>
+                  <button class="set-circle ${done ? 'done' : ''}" data-set="${ex.id}" data-idx="${i}" data-rest="${ex.rest}" data-exname="${ex.name.replace(/"/g, '&quot;')}">${i + 1}</button>
                 `).join('')}
               </div>
             </div>
             <div class="ex-subfooter">
               <span>Última: ${ld.lastWeight !== null ? ld.lastWeight + ' kg' : '—'}</span>
-              <span>PR: <strong style="color:var(--amber)">${ld.pr ? ld.pr + ' kg' : '—'}</strong></span>
+              <span>PR: <strong style="color:var(--accent)">${ld.pr ? ld.pr + ' kg' : '—'}</strong></span>
             </div>
           </div>
         `;
@@ -1956,10 +2122,10 @@
           <div class="card cardio-box">
             <div class="check-row" id="cardioRow" data-cid="${day.cardio.id}">
               <div>
-                <div style="font-weight:700; font-size:14px; color:var(--amber);">${day.cardio.title}</div>
+                <div style="font-weight:700; font-size:14px; color:var(--lilac);">${day.cardio.title}</div>
                 <div class="text-xs text-muted" style="margin-top:2px;">${day.cardio.desc}</div>
               </div>
-              <div class="checkbox-ui amber ${cDone ? 'checked' : ''}">${cDone ? '✓' : ''}</div>
+              <div class="checkbox-ui lilac ${cDone ? 'checked' : ''}">${cDone ? '✓' : ''}</div>
             </div>
           </div>
         `;
@@ -1967,7 +2133,7 @@
 
       html += `
         <button class="btn btn-primary" id="finishWorkoutBtn" style="margin-top:6px;">
-          Concluir e Registrar no Calendário
+          Concluir Treino de Hoje
         </button>
       `;
 
@@ -1998,11 +2164,12 @@
       }));
 
       listEl.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => {
-        const sets = state.setsDone[b.dataset.set];
+        const today = getLocalDateStr();
+        const sets = state.setsDoneByDate[today][b.dataset.set];
         const idx = Number(b.dataset.idx);
         sets[idx] = !sets[idx];
         saveState();
-        if (sets[idx]) startRestTimer(Number(b.dataset.rest));
+        if (sets[idx]) startRestTimer(Number(b.dataset.rest), b.dataset.exname);
         renderWorkouts();
       }));
 
@@ -2032,12 +2199,111 @@
         };
         saveState();
         renderWorkouts();
-        showToast('Treino registrado no calendário!');
+        showToast('Treino concluído e salvo no calendário!');
       });
     }
 
     /* ========================================================================
-       7. TAB 2: REFEIÇÕES (PLANO INTERATIVO DA NUTRI)
+       7. TAB 2: CALENDÁRIO
+       ======================================================================== */
+    let calView = new Date();
+    let calSelected = getLocalDateStr();
+
+    document.getElementById('calPrev').addEventListener('click', () => {
+      calView = new Date(calView.getFullYear(), calView.getMonth() - 1, 1); renderCalendar();
+    });
+    document.getElementById('calNext').addEventListener('click', () => {
+      calView = new Date(calView.getFullYear(), calView.getMonth() + 1, 1); renderCalendar();
+    });
+
+    function renderCalendar() {
+      const y = calView.getFullYear(), m = calView.getMonth();
+      const todayStr = getLocalDateStr();
+      document.getElementById('calMonthTitle').textContent = calView.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+
+      const firstDay = new Date(y, m, 1).getDay();
+      const daysInMonth = new Date(y, m + 1, 0).getDate();
+      let html = '';
+      for (let i = 0; i < firstDay; i++) html += '<div class="cal-day empty"></div>';
+
+      let monthTreinos = 0;
+      for (let d = 1; d <= daysInMonth; d++) {
+        const ds = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+        const entry = state.calendar[ds];
+        const st = entry ? entry.status : '';
+        if (st === 'treino') monthTreinos++;
+        const hasNote = entry && entry.note && entry.note.trim().length > 0;
+        html += `
+          <button class="cal-day ${st ? 'st-' + st : ''} ${ds === todayStr ? 'today' : ''} ${ds === calSelected ? 'selected' : ''}" data-cdate="${ds}">
+            <span>${d}</span>
+            ${hasNote ? '<span class="pip"></span>' : ''}
+          </button>
+        `;
+      }
+
+      const grid = document.getElementById('calGrid');
+      grid.innerHTML = html;
+      grid.querySelectorAll('[data-cdate]').forEach(b => b.addEventListener('click', () => {
+        calSelected = b.dataset.cdate; renderCalendar();
+      }));
+
+      // Meta semanal (Seg-Sex)
+      const now = new Date();
+      const dow = now.getDay();
+      const mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (dow === 0 ? -6 : 1 - dow));
+      let weekDone = 0;
+      for (let i = 0; i < 5; i++) {
+        const d = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i);
+        const e = state.calendar[getLocalDateStr(d)];
+        if (e && e.status === 'treino') weekDone++;
+      }
+      document.getElementById('calWeekVal').textContent = `${weekDone} / 5`;
+      document.getElementById('calWeekBar').style.width = `${Math.min(100, (weekDone / 5) * 100)}%`;
+      document.getElementById('calMonthVal').textContent = monthTreinos;
+
+      // Sequência ativa
+      let streak = 0;
+      const cur = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      for (let i = 0; i < 365; i++) {
+        const e = state.calendar[getLocalDateStr(cur)];
+        if (e && (e.status === 'treino' || e.status === 'cardio')) streak++;
+        else if (i > 0) break;
+        cur.setDate(cur.getDate() - 1);
+      }
+      document.getElementById('calStreakVal').textContent = `${streak}d`;
+
+      const selEntry = state.calendar[calSelected] || { status: '', note: '' };
+      document.getElementById('calSelectedTitle').textContent = `Dia ${formatBR(calSelected)}`;
+      const badge = document.getElementById('calSelectedBadge');
+      badge.className = selEntry.status === 'treino' ? 'badge badge-accent' : selEntry.status === 'cardio' ? 'badge badge-lilac' : 'badge badge-neutral';
+      badge.textContent = selEntry.status === 'treino' ? 'Treino Feito' : selEntry.status === 'cardio' ? 'Cardio / Ativo' : selEntry.status === 'descanso' ? 'Descanso' : 'Livre';
+
+      document.querySelectorAll('.st-btn').forEach(b => {
+        b.className = 'st-btn';
+        if (b.dataset.st === selEntry.status) b.classList.add(`active-${selEntry.status}`);
+      });
+      document.getElementById('calNoteInput').value = selEntry.note || '';
+    }
+
+    document.querySelectorAll('.st-btn').forEach(b => b.addEventListener('click', () => {
+      const st = b.dataset.st;
+      if (st === 'limpar') delete state.calendar[calSelected];
+      else {
+        const cur = state.calendar[calSelected] || { note: '' };
+        state.calendar[calSelected] = { status: st, note: cur.note };
+      }
+      saveState(); renderCalendar();
+    }));
+
+    document.getElementById('calNoteInput').addEventListener('input', (e) => {
+      const cur = state.calendar[calSelected] || { status: '' };
+      cur.note = e.target.value;
+      state.calendar[calSelected] = cur;
+      saveState();
+    });
+
+    /* ========================================================================
+       8. TAB 3: REFEIÇÕES
        ======================================================================== */
     document.querySelectorAll('[data-profile]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -2118,13 +2384,13 @@
                 <div class="slot-group">
                   <div class="slot-label">
                     <span>${slot.label}</span>
-                    ${slot.optional ? '<span class="badge badge-coral">Opcional</span>' : ''}
+                    ${slot.optional ? '<span class="badge badge-rose">Opcional</span>' : ''}
                   </div>
                   <div class="chip-wrap">
                     ${slot.options.map(optText => {
                       if (slot.fixed) return `<span class="choice-chip fixed">${optText}</span>`;
                       const sel = chosen === optText;
-                      return `<button class="choice-chip ${sel ? 'selected' : ''}" data-chip-key="${key}" data-chip-val="${optText.replace(/"/g, '&quot;')}" data-chip-opt="${slot.optional ? '1' : '0'}">${optText}</button>`;
+                      return `<button class="choice-chip ${sel ? 'selected' : ''}" data-chip-key="${key}" data-chip-val="${optText.replace(/"/g, '&quot;')}">${optText}</button>`;
                     }).join('')}
                   </div>
                 </div>
@@ -2160,7 +2426,6 @@
         saveState(); renderMeals();
       }));
 
-      // Resumo das escolhas de hoje
       const summaryEl = document.getElementById('mealSummaryList');
       const lines = meals.map(meal => {
         const activeOptId = state.mealOptTab[meal.id] || meal.options[0].id;
@@ -2173,106 +2438,6 @@
       });
       summaryEl.innerHTML = lines.join('');
     }
-
-    /* ========================================================================
-       8. TAB 3: CALENDÁRIO
-       ======================================================================== */
-    let calView = new Date();
-    let calSelected = getLocalDateStr();
-
-    document.getElementById('calPrev').addEventListener('click', () => {
-      calView = new Date(calView.getFullYear(), calView.getMonth() - 1, 1); renderCalendar();
-    });
-    document.getElementById('calNext').addEventListener('click', () => {
-      calView = new Date(calView.getFullYear(), calView.getMonth() + 1, 1); renderCalendar();
-    });
-
-    function renderCalendar() {
-      const y = calView.getFullYear(), m = calView.getMonth();
-      const todayStr = getLocalDateStr();
-      document.getElementById('calMonthTitle').textContent = calView.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
-
-      const firstDay = new Date(y, m, 1).getDay();
-      const daysInMonth = new Date(y, m + 1, 0).getDate();
-      let html = '';
-      for (let i = 0; i < firstDay; i++) html += '<div class="cal-day empty"></div>';
-
-      let monthTreinos = 0;
-      for (let d = 1; d <= daysInMonth; d++) {
-        const ds = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-        const entry = state.calendar[ds];
-        const st = entry ? entry.status : '';
-        if (st === 'treino') monthTreinos++;
-        const hasNote = entry && entry.note && entry.note.trim().length > 0;
-        html += `
-          <button class="cal-day ${st ? 'st-' + st : ''} ${ds === todayStr ? 'today' : ''} ${ds === calSelected ? 'selected' : ''}" data-cdate="${ds}">
-            <span>${d}</span>
-            ${hasNote ? '<span class="pip"></span>' : ''}
-          </button>
-        `;
-      }
-
-      const grid = document.getElementById('calGrid');
-      grid.innerHTML = html;
-      grid.querySelectorAll('[data-cdate]').forEach(b => b.addEventListener('click', () => {
-        calSelected = b.dataset.cdate; renderCalendar();
-      }));
-
-      // Meta semanal (Seg-Sex)
-      const now = new Date();
-      const dow = now.getDay();
-      const mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (dow === 0 ? -6 : 1 - dow));
-      let weekDone = 0;
-      for (let i = 0; i < 5; i++) {
-        const d = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i);
-        const e = state.calendar[getLocalDateStr(d)];
-        if (e && e.status === 'treino') weekDone++;
-      }
-      document.getElementById('calWeekVal').textContent = `${weekDone} / 5`;
-      document.getElementById('calWeekBar').style.width = `${Math.min(100, (weekDone / 5) * 100)}%`;
-      document.getElementById('calMonthVal').textContent = monthTreinos;
-
-      // Sequência ativa
-      let streak = 0;
-      const cur = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-      for (let i = 0; i < 365; i++) {
-        const e = state.calendar[getLocalDateStr(cur)];
-        if (e && (e.status === 'treino' || e.status === 'cardio')) streak++;
-        else if (i > 0) break;
-        cur.setDate(cur.getDate() - 1);
-      }
-      document.getElementById('calStreakVal').textContent = `${streak}d`;
-
-      // Painel do dia selecionado
-      const selEntry = state.calendar[calSelected] || { status: '', note: '' };
-      document.getElementById('calSelectedTitle').textContent = `Dia ${formatBR(calSelected)}`;
-      const badge = document.getElementById('calSelectedBadge');
-      badge.className = selEntry.status === 'treino' ? 'badge badge-accent' : selEntry.status === 'cardio' ? 'badge badge-amber' : 'badge badge-neutral';
-      badge.textContent = selEntry.status === 'treino' ? 'Treino' : selEntry.status === 'cardio' ? 'Cardio / Ativo' : selEntry.status === 'descanso' ? 'Descanso' : 'Livre';
-
-      document.querySelectorAll('.st-btn').forEach(b => {
-        b.className = 'st-btn';
-        if (b.dataset.st === selEntry.status) b.classList.add(`active-${selEntry.status}`);
-      });
-      document.getElementById('calNoteInput').value = selEntry.note || '';
-    }
-
-    document.querySelectorAll('.st-btn').forEach(b => b.addEventListener('click', () => {
-      const st = b.dataset.st;
-      if (st === 'limpar') delete state.calendar[calSelected];
-      else {
-        const cur = state.calendar[calSelected] || { note: '' };
-        state.calendar[calSelected] = { status: st, note: cur.note };
-      }
-      saveState(); renderCalendar();
-    }));
-
-    document.getElementById('calNoteInput').addEventListener('input', (e) => {
-      const cur = state.calendar[calSelected] || { status: '' };
-      cur.note = e.target.value;
-      state.calendar[calSelected] = cur;
-      saveState();
-    });
 
     /* ========================================================================
        9. TAB 4: PROGRESSO (PESO 48 -> 52 KG, SVG CHART, PRS & BACKUP)
@@ -2309,8 +2474,8 @@
 
       document.getElementById('weightChartBox').innerHTML = `
         <svg viewBox="0 0 ${W} ${H}" width="100%" height="100%" preserveAspectRatio="none">
-          <line x1="${pL}" y1="${goalY.toFixed(1)}" x2="${W - pR}" y2="${goalY.toFixed(1)}" stroke="var(--amber)" stroke-dasharray="4 4" stroke-width="1.3" opacity="0.8" />
-          <text x="${pL + 4}" y="${(goalY - 5).toFixed(1)}" fill="var(--amber)" font-size="10" font-weight="700">Meta 52 kg</text>
+          <line x1="${pL}" y1="${goalY.toFixed(1)}" x2="${W - pR}" y2="${goalY.toFixed(1)}" stroke="var(--lilac)" stroke-dasharray="4 4" stroke-width="1.3" opacity="0.85" />
+          <text x="${pL + 4}" y="${(goalY - 5).toFixed(1)}" fill="var(--lilac)" font-size="10" font-weight="700">Meta 52 kg</text>
           <text x="4" y="${pT + 4}" fill="var(--text-subtle)" font-size="10">${maxW.toFixed(0)}kg</text>
           <text x="4" y="${H - pB}" fill="var(--text-subtle)" font-size="10">${minW.toFixed(0)}kg</text>
           ${pts.length > 1 ? `<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />` : ''}
@@ -2322,14 +2487,13 @@
         </svg>
       `;
 
-      // Histórico
       const histEl = document.getElementById('weightHistory');
       histEl.innerHTML = [...sorted].reverse().map(item => `
         <div class="history-item">
           <span>${formatBR(item.date)}</span>
           <div style="display:flex; align-items:center; gap:10px;">
             <strong>${item.weight.toFixed(1).replace('.', ',')} kg</strong>
-            ${state.weights.length > 1 ? `<button data-del-w="${item.date}" style="color:var(--coral); font-weight:700; padding:2px 6px;">✕</button>` : ''}
+            ${state.weights.length > 1 ? `<button data-del-w="${item.date}" style="color:var(--rose-deep); font-weight:700; padding:2px 6px;">✕</button>` : ''}
           </div>
         </div>
       `).join('');
@@ -2339,7 +2503,6 @@
         saveState(); renderProgress();
       }));
 
-      // PRs
       document.getElementById('prGrid').innerHTML = BENCHMARK_LIFTS.map(l => {
         const d = state.loads[l.id] || { weight: 0, pr: 0 };
         return `
@@ -2347,7 +2510,7 @@
             <div class="pr-name">${l.name}</div>
             <div class="pr-val">
               <span>${d.weight ? d.weight + ' kg' : '—'}</span>
-              ${d.pr ? `<span class="badge badge-amber" style="font-size:10px;">PR ${d.pr}</span>` : ''}
+              ${d.pr ? `<span class="badge badge-accent" style="font-size:10px;">PR ${d.pr}</span>` : ''}
             </div>
           </div>
         `;
@@ -2404,8 +2567,8 @@
       applyTheme();
       updateHeaderGoal();
       renderWorkouts();
-      renderMeals();
       renderCalendar();
+      renderMeals();
       renderProgress();
     }
 
